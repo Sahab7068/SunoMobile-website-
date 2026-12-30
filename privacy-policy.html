@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Laddoo Blast</title>
+  <style>
+    :root {
+      --bg: #fcf8f2;
+      --card: #ffffff;
+      --maroon: #5e1726;
+      --saffron: #c98316;
+      --saffron-soft: #fff4df;
+      --text: #2a1d1f;
+      --muted: #655255;
+      --border: #eadbc6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4b1220 0%, #7a2135 100%);
+      color: #fff8eb;
+      padding: 40px 20px 36px;
+      border-bottom: 4px solid var(--saffron);
+      text-align: center;
+    }
+
+    header .badge {
+      display: inline-block;
+      background: rgba(255, 224, 150, 0.16);
+      border: 1px solid rgba(255, 210, 112, 0.45);
+      color: #ffe299;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    header p {
+      margin: 0;
+      color: #f6e6c8;
+      font-size: 15px;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 28px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px;
+      box-shadow: 0 6px 24px rgba(75, 18, 32, 0.06);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      background: var(--saffron-soft);
+      border: 1px solid #f0d7a6;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 14px;
+    }
+
+    .meta-grid div strong {
+      display: block;
+      color: var(--maroon);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    h2 {
+      color: var(--maroon);
+      font-size: 19px;
+      margin: 28px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: #fdf6ec;
+      border-left: 4px solid var(--saffron);
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+      margin: 14px 0;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 14px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #faf0e1;
+      color: var(--maroon);
+      font-weight: 600;
+    }
+
+    a {
+      color: #8c263c;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: var(--maroon);
+    }
+
+    code {
+      background: #f5ede1;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: var(--maroon);
+      word-break: break-word;
+    }
+
+    .contact-box {
+      background: var(--saffron-soft);
+      border: 1px solid #efd5a2;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 8px 16px 28px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px 18px;
+      }
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      thead {
+        display: none;
+      }
+      tr {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        margin-bottom: 10px;
+        overflow: hidden;
+      }
+      td {
+        border: none;
+        border-bottom: 1px solid #f2e8da;
+        padding: 8px 12px;
+      }
+      td:last-child {
+        border-bottom: none;
+      }
+      td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: var(--maroon);
+        margin-bottom: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Google Play Store Compliance</div>
+    <h1>Privacy Policy</h1>
+    <p>Laddoo Blast: Match 3 Puzzle (Android)</p>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="meta-grid">
+        <div>
+          <strong>App Name</strong>
+          Laddoo Blast
+        </div>
+        <div>
+          <strong>Package Name</strong>
+          <code>com.aistudio.laddooblast.mthqz</code>
+        </div>
+        <div>
+          <strong>Effective Date</strong>
+          December 30, 2026
+        </div>
+        <div>
+          <strong>Contact Email</strong>
+          <a href="mailto:sahablalnishad49@gmail.com">sahablalnishad49@gmail.com</a>
+        </div>
+      </div>
+
+      <p>
+        This Privacy Policy explains how <strong>Laddoo Blast</strong> handles information when you install and play the Android mobile game. We respect your privacy and designed the game to be playable offline without requiring an account, login, or direct personal registration.
+      </p>
+
+      <div class="highlight-box">
+        <strong>Quick Summary:</strong> We do not operate a personal data server, do not ask for your name, phone number, or photos, and do not require sign-in. Game progress is stored locally on your device. Advertising and consent management are provided by Google AdMob and Google UMP.
+      </div>
+
+      <h2>1. Information Stored Locally on Your Device</h2>
+      <p>
+        Laddoo Blast uses Android Jetpack DataStore to save gameplay state directly on your device so your progress persists between sessions:
+      </p>
+      <ul>
+        <li>Coins, boosters (such as hammers), bonus event points, and unlocked levels</li>
+        <li>Per-level star ratings and daily reward claim day</li>
+        <li>Audio and haptics preferences (Master, Music, SFX, and Ambient volume levels, mute toggles, and vibration toggle)</li>
+        <li>In-app Audience &amp; Families safety preference and ad frequency/cooldown counters</li>
+      </ul>
+      <p>
+        This local data stays on your device (unless backed up by your standard Android system backup settings) and is not transmitted to any developer-owned server.
+      </p>
+
+      <h2>2. Third-Party Services &amp; Advertising</h2>
+      <p>
+        The app integrates the following official Google SDKs to display ads and respect regional privacy laws:
+      </p>
+      <ul>
+        <li><strong>Google Mobile Ads SDK (AdMob)</strong> — used to load and display Interstitial, optional Rewarded Interstitial, and App Open ads.</li>
+        <li><strong>Google User Messaging Platform (UMP) SDK</strong> — used to request and manage user consent where required by applicable privacy laws.</li>
+      </ul>
+      <p>
+        Depending on your region, device settings, and consent choice, Google Mobile Ads may automatically collect and process certain data to deliver, frequency-cap, measure, and prevent fraud in ads:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Examples</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Data Category">Device or Other IDs</td>
+            <td data-label="Examples">Android Advertising ID (AAID)</td>
+            <td data-label="Purpose">Ad delivery, capping, measurement, and fraud prevention</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category">Approximate Location</td>
+            <td data-label="Examples">Coarse location derived from IP address</td>
+            <td data-label="Purpose">Regional consent handling and ad relevance</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category">App Interactions</td>
+            <td data-label="Examples">Ad impressions, clicks, and video reward completion events</td>
+            <td data-label="Purpose">Ad performance, analytics, and rewarding opt-in bonus ads</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category">App Info &amp; Performance</td>
+            <td data-label="Examples">SDK diagnostics, crash logs, and basic device/OS info</td>
+            <td data-label="Purpose">Stability, diagnostics, and compatibility</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        We do not sell your personal information. For details on how Google processes data, please review Google’s policies:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Information From Advertising Technologies</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob &amp; AdSense Data Disclosure</a></li>
+      </ul>
+
+      <h2>3. Consent &amp; Regional Privacy Rights (GDPR, UK, US States)</h2>
+      <p>
+        Where required by law (including the EEA, UK, Switzerland, and applicable US states), Laddoo Blast waits for the Google UMP consent flow before initializing ad requests. You can review or change your advertising privacy preferences at any time inside the app by going to:
+      </p>
+      <p><strong>Settings &amp; Privacy &rarr; Manage Ad Privacy Preferences</strong></p>
+      <p>
+        You can also play all core puzzle levels offline without watching ads or providing advertising consent.
+      </p>
+
+      <h2>4. App Permissions</h2>
+      <p>Laddoo Blast requests only the minimal permissions needed for gameplay and ads:</p>
+      <ul>
+        <li><code>INTERNET</code> — required to load ads and display UMP consent forms.</li>
+        <li><code>ACCESS_NETWORK_STATE</code> — used to check connectivity so the game runs smoothly offline without blocking gameplay.</li>
+        <li><code>VIBRATE</code> — used only for optional tactile haptic feedback (can be turned off in Settings).</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code> — merged by Google Mobile Ads SDK for advertising and fraud prevention on supported Android versions.</li>
+      </ul>
+      <p>
+        The app does <strong>not</strong> request access to your camera, microphone, contacts, precise GPS location, SMS, or external photo/file storage.
+      </p>
+
+      <h2>5. Children’s Privacy &amp; Families Safety</h2>
+      <p>
+        We do not knowingly collect personally identifiable information from children under 13 (or the applicable age of consent in your country). Laddoo Blast includes an in-app <strong>Audience &amp; Families Safety</strong> setting that updates Google Mobile Ads <code>RequestConfiguration</code> (including child-directed treatment, under-age-of-consent tagging, and maximum ad content rating). When Families / Child-Directed mode is selected, only G-rated, non-personalized ads are requested.
+      </p>
+      <p>
+        If you are a parent or guardian and believe a child has provided personal information directly to us, please contact us at the email below so we can assist promptly.
+      </p>
+
+      <h2>6. Data Security</h2>
+      <p>
+        Network communications performed by Google Mobile Ads SDK and Google UMP SDK are encrypted in transit using HTTPS/TLS. Because Laddoo Blast does not maintain a custom backend database for user accounts, no passwords or personal profiles are stored on our servers.
+      </p>
+
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Local Game Data:</strong> You can delete all saved coins, stars, settings, and progress at any time by clearing the app’s storage in Android Settings or uninstalling Laddoo Blast.</li>
+        <li><strong>Advertising Data:</strong> You can reset or delete your Android Advertising ID in your device’s <em>Settings &rarr; Google &rarr; Ads</em> (or <em>Privacy &rarr; Ads</em>) menu, and update consent preferences inside the app.</li>
+      </ul>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates, new features, or legal/Google Play policy changes. When changes are made, the updated policy will be posted on this page with a revised Effective Date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <div class="contact-box">
+        <p style="margin-bottom: 6px;">
+          If you have any questions, privacy requests, or concerns about this Privacy Policy or Laddoo Blast, please contact the developer:
+        </p>
+        <p style="margin: 0;">
+          <strong>App:</strong> Laddoo Blast (<code>com.aistudio.laddooblast.mthqz</code>)<br>
+          <strong>Email:</strong> <a href="mailto:sahablalnishad49@gmail.com">sahablalnishad49@gmail.com</a>
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Laddoo Blast. All rights reserved.
+  </footer>
+</body>
+</html>
